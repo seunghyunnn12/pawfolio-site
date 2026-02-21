@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawfolio - AI 반려동물 건강 포트폴리오</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background: #FFF7ED;
+            color: #1A1A1A;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 60px 24px;
+            text-align: center;
+        }
+        .icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 32px;
+            box-shadow: 6px 6px 16px rgba(0,0,0,0.12), -4px -4px 10px rgba(255,255,255,0.8);
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #F97316;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .tagline {
+            font-size: 16px;
+            color: #78716C;
+            margin-bottom: 48px;
+        }
+        .features {
+            display: grid;
+            gap: 16px;
+            text-align: left;
+            margin-bottom: 48px;
+        }
+        .feature-card {
+            background: #FFFCF9;
+            border: 2px solid #FED7AA;
+            border-radius: 20px;
+            padding: 20px 24px;
+            box-shadow: 4px 4px 12px rgba(0,0,0,0.08), -3px -3px 8px rgba(255,255,255,0.7);
+        }
+        .feature-card .emoji { font-size: 24px; margin-bottom: 8px; display: block; }
+        .feature-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+        .feature-card p { font-size: 14px; color: #78716C; line-height: 1.5; }
+        .download-btn {
+            display: inline-block;
+            background: #F97316;
+            color: white;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 24px;
+            font-size: 17px;
+            font-weight: 700;
+            border: 2px solid #F97316;
+            box-shadow: 6px 6px 16px rgba(0,0,0,0.12), -4px -4px 10px rgba(255,255,255,0.8);
+            transition: transform 0.1s;
+            margin-bottom: 48px;
+        }
+        .download-btn:active { transform: scale(0.97); }
+        .pets-img {
+            width: 280px;
+            max-width: 100%;
+            margin-bottom: 32px;
+        }
+        footer {
+            font-size: 13px;
+            color: #A8A29E;
+            line-height: 1.8;
+        }
+        footer a { color: #F97316; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="icon.png" alt="Pawfolio" class="icon">
+        <h1>Pawfolio</h1>
+        <p class="tagline">AI 반려동물 건강 포트폴리오</p>
+
+        <div class="features">
+            <div class="feature-card">
+                <span class="emoji">📸</span>
+                <h3>AI 영수증 자동 인식</h3>
+                <p>동물병원 영수증을 촬영하면 AI가 병원명, 날짜, 금액, 진료 내용을 자동 추출합니다.</p>
+            </div>
+            <div class="feature-card">
+                <span class="emoji">📊</span>
+                <h3>통계 & 차트</h3>
+                <p>월별 지출 분석, 체중 변화 추이, 진료 유형별 비율을 한눈에 확인하세요.</p>
+            </div>
+            <div class="feature-card">
+                <span class="emoji">📄</span>
+                <h3>PDF 건강 리포트</h3>
+                <p>진료 이력을 PDF로 내보내 동물병원이나 펫시터에게 공유할 수 있습니다.</p>
+            </div>
+            <div class="feature-card">
+                <span class="emoji">🎨</span>
+                <h3>AI 캐릭터 생성</h3>
+                <p>반려동물 사진으로 픽사, 지브리, 디즈니 스타일 캐릭터를 만들어보세요.</p>
+            </div>
+            <div class="feature-card">
+                <span class="emoji">👨‍👩‍👧</span>
+                <h3>가족 공유</h3>
+                <p>가족 구성원을 초대하여 함께 반려동물 건강을 관리하세요.</p>
+            </div>
+        </div>
+
+        <a href="https://play.google.com/store/apps/details?id=com.pawfolio.app" class="download-btn">
+            Google Play에서 다운로드
+        </a>
+
+        <br><br>
+        <img src="pets.png" alt="Pawfolio Pets" class="pets-img">
+
+        <footer>
+            <p>&copy; 2026 Pawfolio. All rights reserved.</p>
+            <p><a href="privacy.html">개인정보처리방침</a></p>
+        </footer>
+    </div>
+</body>
+</html>
